@@ -24,3 +24,14 @@ Simple ATM Simulator
 ## Language
 
 Python 3.13
+## Week 2 – Data Structures & File Handling
+
+- List CRUD Operations
+- Word Frequency Counter
+- Nested Loop Pattern
+- Largest and Smallest Number
+- Sorting using Lambda
+- Contact Book
+- Word Counter
+- JSON File Reader
+- Student Management System
