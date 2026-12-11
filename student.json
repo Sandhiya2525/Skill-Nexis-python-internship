@@ -1,6 +1,6 @@
 {
-    "name": "Arun",
-    "roll_number": 101,
-    "marks": 85,
-    "department": "CSE"
+    "name": "Sandhiya",
+    "age": 20,
+    "course": "Computer Science",
+    "marks": 85
 }

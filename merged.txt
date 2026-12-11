@@ -1,0 +1,4 @@
+Welcome to Python Programming.
+Python is easy to learn.
+File handling is an important concept.
+Python supports multiple file operations.
